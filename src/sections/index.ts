@@ -1,0 +1,6 @@
+export { Hero } from './hero/hero'
+export { StackStrip } from './stack-strip'
+export { Work } from './work/work'
+export { Experience } from './experience/experience'
+export { Skills } from './skills/skills'
+export { Contact } from './contact/contact'

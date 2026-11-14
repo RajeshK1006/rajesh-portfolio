@@ -1,0 +1,145 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/*
+ * Design tokens for the whole site.
+ * Change a colour here and every component that uses it updates.
+ * The names follow shadcn/ui conventions, so shadcn components pick them up too.
+ */
+:root {
+  --radius: 1.5rem;
+
+  --background: #f5f6f8;
+  --foreground: #1b1d24;
+
+  --card: #ffffff;
+  --card-foreground: #1b1d24;
+  --popover: #ffffff;
+  --popover-foreground: #1b1d24;
+
+  /* Dark pill buttons */
+  --primary: #1b1d24;
+  --primary-foreground: #ffffff;
+
+  /* White pill buttons */
+  --secondary: #ffffff;
+  --secondary-foreground: #1b1d24;
+
+  --muted: #eef0f4;
+  --muted-foreground: #5d6370;
+  --body: #4a4f5c;
+
+  /* Indigo brand colour, used sparingly */
+  --accent: #e8eafb;
+  --accent-foreground: #4353d6;
+  --brand: #4353d6;
+  --brand-soft: #e8eafb;
+
+  /* "Open to roles" and "Now" badges */
+  --success: #2fa866;
+  --success-soft: #e6f4ec;
+  --success-foreground: #1e6b43;
+
+  --destructive: #c8322b;
+  --border: #e4e6eb;
+  --input: #e4e6eb;
+  --ring: #4353d6;
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque Variable", "Inter Variable", ui-sans-serif, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-body: var(--body);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-brand: var(--brand);
+  --color-brand-soft: var(--brand-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-foreground: var(--success-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) - 16px);
+  --radius-md: calc(var(--radius) - 12px);
+  --radius-lg: calc(var(--radius) - 4px);
+  --radius-xl: var(--radius);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --animate-enter: enter 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/60;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    /* Keeps headings clear of the sticky nav when jumping to a section */
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-3 outline-brand;
+  }
+
+  ::selection {
+    @apply bg-brand-soft text-brand;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
