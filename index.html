@@ -1,31 +1,96 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="theme-color" content="#F5F6F8" />
 
-    <!-- SEO: edit these when your details change -->
-    <title>Rajesh K | Software Engineer (.NET, SQL Server, React)</title>
-    <meta
-      name="description"
-      content="Rajesh K is a software engineer in Chennai building ERP software for manufacturers with ASP.NET Core, SQL Server and React. Open to full-stack and backend roles."
-    />
-    <meta name="author" content="Rajesh K" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- Link previews on LinkedIn, WhatsApp, Slack -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Rajesh K | Software Engineer" />
-    <meta
-      property="og:description"
-      content=".NET, SQL Server and React engineer in Chennai. Open to full-stack and backend roles."
-    />
-    <meta property="og:image" content="/og-image.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+  <!-- ===== Primary SEO ===== -->
+  <!-- Title: about 60 characters, so Google doesn't cut it off -->
+  <title>Rajesh K | Software Engineer (.NET, SQL Server, React)</title>
+  <!-- Description: about 155 characters, shown under the title in search results -->
+  <meta name="description"
+    content="Rajesh K is a software engineer in Chennai building ERP software with ASP.NET Core, SQL Server and React. Open to full-stack and backend developer roles." />
+  <meta name="author" content="Rajesh K" />
+  <meta name="keywords"
+    content="Rajesh K, software engineer, software developer, full-stack developer, backend developer, .NET developer, ASP.NET Core, C#, SQL Server, React, WinForms, Chennai" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://rajesh-portfolio-sde.vercel.app/" />
+
+  <!-- ===== Icons and theme ===== -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/profile.png" />
+  <meta name="theme-color" content="#F5F6F8" />
+
+  <!-- ===== Open Graph: LinkedIn, WhatsApp, Facebook, Slack ===== -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Rajesh K" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:url" content="https://rajesh-portfolio-sde.vercel.app/" />
+  <meta property="og:title" content="Rajesh K | Software Engineer (.NET, SQL Server, React)" />
+  <meta property="og:description"
+    content="I build the software manufacturers run on. .NET APIs, SQL Server and React engineer in Chennai, open to full-stack and backend roles." />
+  <meta property="og:image" content="https://rajesh-portfolio-sde.vercel.app/og-image.png" />
+  <meta property="og:image:secure_url" content="https://rajesh-portfolio-sde.vercel.app/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Rajesh K, software engineer: I build the software manufacturers run on." />
+  <meta property="profile:first_name" content="Rajesh" />
+  <meta property="profile:last_name" content="K" />
+
+  <!-- ===== X / Twitter ===== -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rajesh K | Software Engineer (.NET, SQL Server, React)" />
+  <meta name="twitter:description"
+    content="I build the software manufacturers run on. Open to full-stack and backend roles." />
+  <meta name="twitter:image" content="https://rajesh-portfolio-sde.vercel.app/og-image.png" />
+  <meta name="twitter:image:alt" content="Rajesh K, software engineer: I build the software manufacturers run on." />
+
+  <!-- ===== Structured data: tells Google this page is about a person ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rajesh K",
+    "url": "https://YOUR-DOMAIN.vercel.app/",
+    "image": "https://rajesh-portfolio-sde.vercel.app/profile.png",
+    "jobTitle": "Software Engineer",
+    "worksFor": { "@type": "Organization", "name": "TVS Next" },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "addressCountry": "IN"
+    },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "SRM Institute of Science and Technology" },
+      { "@type": "CollegeOrUniversity", "name": "Gurunanak College" }
+    ],
+    "knowsAbout": [
+      "C#", "ASP.NET Core", "SQL Server", "T-SQL", "React", "Angular",
+      "WinForms", "DevExpress", "Docker", "AWS", "ERP software"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/rajesh-k-sde",
+      "https://github.com/RajeshK1006"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+
+  <!-- Shown only if JavaScript is off, so some crawlers still see real content -->
+  <noscript>
+    <h1>Rajesh K, Software Engineer</h1>
+    <p>Software engineer in Chennai building ERP software for manufacturers with ASP.NET Core, SQL Server and React.
+      Open to full-stack and backend roles.</p>
+    <p><a href="https://www.linkedin.com/in/rajesh-k-sde">LinkedIn</a></p>
+  </noscript>
+
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
 </html>
