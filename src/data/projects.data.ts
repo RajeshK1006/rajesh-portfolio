@@ -20,7 +20,7 @@ export const projects: Project[] = [
       'Version history for SQL Server stored procedures. Legacy procs often get edited straight in SSMS with no record of what changed. ProcVault tracks every change, commits it to git and emails the team when production changes.',
     tags: ['C#', '.NET', 'SQL Server', 'Git'],
     flow: ['ALTER PROC', 'Detected', 'Git commit', 'Prod alert'],
-    link: { label: 'View on GitHub', href: 'https://github.com/your-username/procvault' },
+    link: { label: 'View on GitHub', href: 'https://github.com/RajeshK1006/ProcVault' },
     tint: 'indigo',
   },
   {
@@ -31,7 +31,7 @@ export const projects: Project[] = [
       "Sits between a company's apps and AI providers. It checks keys and team budgets, forwards requests and logs usage, so engineering leads can see who spends what.",
     tags: ['Next.js', 'Postgres', 'Redis', 'Vercel'],
     flow: ['Request', 'Budget check', 'Provider', 'Dashboard'],
-    link: { label: 'View on GitHub', href: 'https://github.com/your-username/llm-gateway' },
+    link: { label: 'View on GitHub', href: 'https://github.com/RajeshK1006/GateWay-' },
     tint: 'mint',
   },
   {
