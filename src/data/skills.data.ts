@@ -5,22 +5,48 @@ export const skillsSection: SectionMeta = {
   title: 'Skills and background',
 }
 
+// export const skillGroups: SkillGroup[] = [
+//   {
+//     title: 'Backend',
+//     items: ['C#', 'ASP.NET Core Web API (.NET 6, 7)', 'LINQ', 'Windows Services', 'xUnit', 'Moq'],
+//   },
+//   {
+//     title: 'Database',
+//     items: ['SQL Server', 'T-SQL', 'Stored procedures', 'Query tuning', 'Execution plans'],
+//   },
+//   {
+//     title: 'Frontend',
+//     items: ['React', 'Angular', 'WinForms', 'DevExpress', 'HTML', 'CSS'],
+//   },
+//   {
+//     title: 'Cloud and tools',
+//     items: ['IIS', 'Docker', 'AWS EC2', 'Git', 'Vercel', 'Python for data work'],
+//   },
+// ]
 export const skillGroups: SkillGroup[] = [
   {
     title: 'Backend',
-    items: ['C#', 'ASP.NET Core Web API (.NET 6, 7)', 'LINQ', 'Windows Services', 'xUnit', 'Moq'],
+    items: ['C#', 'ASP.NET Core Web API (.NET 6 to 8)', 'LINQ', 'Windows Services', 'Next.js API routes'],
   },
   {
     title: 'Database',
-    items: ['SQL Server', 'T-SQL', 'Stored procedures', 'Query tuning', 'Execution plans'],
+    items: ['SQL Server', 'T-SQL', 'Stored procedures', 'Query tuning', 'Execution plans', 'Postgres', 'Drizzle ORM'],
   },
   {
     title: 'Frontend',
-    items: ['React', 'Angular', 'WinForms', 'DevExpress', 'HTML', 'CSS'],
+    items: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'shadcn/ui', 'Angular', 'WinForms', 'DevExpress'],
+  },
+  {
+    title: 'AI engineering',
+    items: ['Claude Code', 'GitHub Copilot', 'OpenCode', 'LLM API integration', 'RAG', 'LangChain', 'Qdrant'],
+  },
+  {
+    title: 'Testing',
+    items: ['xUnit', 'Moq', 'Playwright'],
   },
   {
     title: 'Cloud and tools',
-    items: ['IIS', 'Docker', 'AWS EC2', 'Git', 'Vercel', 'Python for data work'],
+    items: ['IIS', 'Docker', 'AWS EC2', 'Git', 'Vercel', 'Clerk', 'Python for data work'],
   },
 ]
 

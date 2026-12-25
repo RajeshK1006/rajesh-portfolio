@@ -22,7 +22,7 @@ function InfoCard({ label, children }: { label: string; children: React.ReactNod
 export function Skills({ meta, groups, education, certifications, writing }: SkillsProps) {
   return (
     <Section meta={meta}>
-      <div className="grid grid-cols-1 gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid grid-cols-1 gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
         {groups.map((group) => (
           <div key={group.title} className="flex flex-col gap-3">
             <h3 className="text-[15px] font-semibold text-brand">{group.title}</h3>
